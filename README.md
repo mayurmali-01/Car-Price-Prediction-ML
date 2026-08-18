@@ -1,45 +1,79 @@
 # 🚗 Car Price Prediction using Machine Learning
 
-A complete **Machine Learning Regression project** that predicts the selling price of used cars based on various vehicle features such as car age, kilometers driven, fuel type, transmission, engine capacity, mileage, maximum power, number of seats, and ownership history.
+<p align="center">
 
-The project follows an end-to-end Machine Learning workflow including **data preprocessing, exploratory data analysis, feature engineering, multiple regression models, model evaluation, cross-validation, hyperparameter tuning, and model saving**.
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python" alt="Python">
+
+  <img src="https://img.shields.io/badge/Machine%20Learning-Regression-orange?style=for-the-badge" alt="Machine Learning">
+
+  <img src="https://img.shields.io/badge/XGBoost-Regression-red?style=for-the-badge" alt="XGBoost">
+
+  <img src="https://img.shields.io/badge/Scikit--Learn-ML-yellow?style=for-the-badge&logo=scikit-learn" alt="Scikit-Learn">
+
+  <img src="https://img.shields.io/badge/Streamlit-Deployed-FF4B4B?style=for-the-badge&logo=streamlit" alt="Streamlit">
+
+</p>
+
+<p align="center">
+  <b>🚘 An end-to-end Machine Learning project for predicting used car prices.</b>
+</p>
 
 ---
 
-## 📌 Project Overview
+## 🌟 Project Overview
 
-Buying and selling used cars involves many factors that influence the final selling price. This project uses historical car data to build a Machine Learning model capable of predicting the estimated selling price of a used car.
+**Car Price Prediction** is an end-to-end Machine Learning regression project developed to estimate the selling price of used cars based on different vehicle characteristics.
 
-The project compares multiple regression algorithms and uses **XGBoost Regression with hyperparameter tuning** to improve predictive performance.
+The project covers the complete Machine Learning workflow:
+
+> 📂 Data Collection → 🧹 Data Preprocessing → 📊 EDA → ⚙️ Feature Engineering → 🤖 Model Building → 📈 Evaluation → 🔁 Cross-Validation → 🎯 Hyperparameter Tuning → 🚀 Deployment
+
+Multiple regression algorithms were trained and compared, with **XGBoost Regression** achieving the best overall performance among the tested models.
+
+The trained model was then integrated into an interactive **Streamlit web application**, allowing users to enter car details and receive an estimated selling price.
 
 ---
 
-## 🎯 Objectives
+# 🎯 Objectives
 
-- Understand and analyze the used-car dataset.
-- Clean and preprocess the data.
-- Handle missing values and duplicate records.
-- Convert and process categorical features.
-- Perform Exploratory Data Analysis (EDA).
-- Identify relationships between car features and selling price.
-- Perform feature engineering.
-- Build multiple regression models.
-- Compare model performance using different evaluation metrics.
+The main objectives of this project are:
+
+- Predict the selling price of used cars.
+- Understand the factors affecting car prices.
+- Perform complete data preprocessing.
+- Analyze the dataset using Exploratory Data Analysis.
+- Transform categorical variables into numerical features.
+- Compare multiple Machine Learning regression algorithms.
+- Evaluate models using different regression metrics.
 - Perform 5-Fold Cross-Validation.
 - Perform hyperparameter tuning.
 - Select the best-performing model.
-- Save the trained model for future predictions.
+- Save the trained model for deployment.
+- Build an interactive Streamlit prediction application.
 
 ---
 
-## 📂 Project Structure
+# 📊 Dataset
+
+The dataset contains information about used cars and their selling prices.
+
+### 🔑 Main Features
+
+| Feature | Description |
+|---|---|
+| `Year` | Manufacturing year of the car |
+| `Kilometers_Driven` | Total kilometers driven |
+| `Location` | City/location of the car |
+| `Fuel_Type` | Type of fuel used |
+| `Transmission` | Manual or Automatic |
+| `Owner_Type` | Previous ownership information |
+| `Mileage` | Mileage of the vehicle |
+| `Engine` | Engine capacity in CC |
+| `Power` | Maximum power in bhp |
+| `Seats` | Number of seats |
+| `Price` | Selling price — Target Variable |
+
+### 🎯 Target Variable
 
 ```text
-Car-Price-Prediction-ML/
-│
-├── 📓 Car Price Prediction.ipynb
-├── 📄 requirements.txt
-├── 📄 README.md
-├── 📄 .gitignore
-│
-└── 🤖 car_price_prediction_model.pkl
+Price
